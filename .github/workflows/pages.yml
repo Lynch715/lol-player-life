@@ -55,6 +55,8 @@ jobs:
       - uses: actions/configure-pages@v5
         with:
           enablement: true
+      - name: Add the purchase notice to Pages
+        run: python3 .github/install-player-notice.py . index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
